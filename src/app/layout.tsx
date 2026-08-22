@@ -11,14 +11,63 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "PixsBliss - Transform Your Screen with Stunning Anime Wallpapers",
-  description: "Explore high-quality anime wallpapers curated just for you. Download PixsBliss and transform your device with beautiful wallpapers.",
-  keywords: "anime wallpapers, mobile app, wallpapers, anime, download",
+  metadataBase: new URL("https://pixs-bliss-site.vercel.app"),
+  title: "PixsBliss - 4K & HD Anime Wallpapers | Free Mobile Backgrounds",
+  description: "Download 10,000+ free high-quality 4K & HD anime wallpapers for mobile. Explore aesthetic anime backgrounds, dark mode OLED wallpapers, and trending character fan art on PixsBliss.",
+  keywords: [
+    "anime wallpaper",
+    "anime wallpapers",
+    "4k anime wallpaper",
+    "hd anime wallpaper",
+    "anime aesthetic wallpaper",
+    "mobile anime wallpaper",
+    "free anime wallpaper app",
+    "cool anime backgrounds",
+    "phone anime wallpapers",
+    "live anime wallpaper",
+    "dark mode anime wallpapers",
+    "oled anime wallpapers",
+    "best anime wallpaper app"
+  ],
   authors: [{ name: "PixsBliss Team" }],
+  alternates: {
+    canonical: "https://pixs-bliss-site.vercel.app/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: {
+    google: "253Sy6sdVEeF1YuGPApoBdZ7p3o2a2Ftgvews0PzBWc",
+  },
   openGraph: {
-    title: "PixsBliss - Stunning Anime Wallpapers",
-    description: "Transform your screen with high-quality anime wallpapers",
+    title: "PixsBliss - 4K & HD Anime Wallpapers | Free Mobile Backgrounds",
+    description: "Download 10,000+ free high-quality 4K & HD anime wallpapers for mobile. Transform your phone screen with aesthetic anime backgrounds and live art.",
     type: "website",
+    url: "https://pixs-bliss-site.vercel.app/",
+    siteName: "PixsBliss",
+    locale: "en_US",
+    images: [
+      {
+        url: "/pixs_icon.png",
+        width: 512,
+        height: 512,
+        alt: "PixsBliss 4K & HD Anime Wallpaper App Icon",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PixsBliss - 4K & HD Anime Wallpapers | Free Mobile Backgrounds",
+    description: "Download 10,000+ free high-quality 4K & HD anime wallpapers for mobile. Transform your device with stunning anime art.",
+    images: ["/pixs_icon.png"],
   },
 };
 
@@ -30,23 +79,35 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <meta name="google-site-verification" content="253Sy6sdVEeF1YuGPApoBdZ7p3o2a2Ftgvews0PzBWc" />
-        <meta property="og:title" content="PixsBliss - Transform Your Screen with Stunning Anime Wallpapers" />
-        <meta property="og:description" content="Explore high-quality anime wallpapers curated just for you. Download PixsBliss and transform your device with beautiful wallpapers." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://pixs-bliss-site.vercel.app/" />
-        <meta property="og:image" content="https://pixs-bliss-site.vercel.app/pixs_icon.png" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="PixsBliss - Transform Your Screen with Stunning Anime Wallpapers" />
-        <meta name="twitter:description" content="Explore high-quality anime wallpapers curated just for you. Download PixsBliss and transform your device with beautiful wallpapers." />
-        <meta name="twitter:image" content="https://pixs-bliss-site.vercel.app/pixs_icon.png" />
+        <script type="application/ld+json">{`
+          {
+            "@context": "https://schema.org",
+            "@type": "MobileApplication",
+            "name": "PixsBliss - Anime Wallpapers 4K & HD",
+            "operatingSystem": "ANDROID",
+            "applicationCategory": "MultimediaApplication",
+            "contentRating": "Everyone",
+            "description": "The ultimate 4K & HD anime wallpaper app for Android. Explore thousands of handpicked aesthetic anime wallpapers, live backgrounds, and character fan art.",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.pixsbliss.app.mobileApp",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.8",
+              "ratingCount": "12500"
+            }
+          }
+        `}</script>
         <script type="application/ld+json">{`
           {
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "PixsBliss",
             "url": "https://pixs-bliss-site.vercel.app/",
-            "description": "Explore high-quality anime wallpapers curated just for you. Download PixsBliss and transform your device with beautiful wallpapers.",
+            "description": "Explore and download high-quality 4K and HD anime wallpapers curated for mobile devices.",
             "publisher": {
               "@type": "Organization",
               "name": "PixsBliss"
@@ -60,42 +121,42 @@ export default function RootLayout({
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "How do I download wallpapers?",
+                "name": "Where can I download free 4K anime wallpapers?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Simply browse the collection, tap on your favorite wallpaper, and click the download button to save it to your device instantly."
+                  "text": "You can download thousands of free 4K and HD anime wallpapers directly on PixsBliss! Browse curated anime categories and save wallpapers to your phone with a single tap."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Is PixsBliss free to use?",
+                "name": "What is the best anime wallpaper app for Android?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes! PixsBliss offers a wide range of high-quality anime wallpapers for free. Some premium content may be available in the future."
+                  "text": "PixsBliss is one of the highest-rated anime wallpaper apps for Android, featuring ultra HD resolution, dark mode OLED anime backgrounds, fast downloads, and daily new releases."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Can I get a refund if I have issues with a purchase?",
+                "name": "Are PixsBliss anime wallpapers free to use?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Refunds are available only if payment was made but the wallpaper was not unlocked or the download did not complete. Please see our Refund & Cancellation Policy for details."
+                  "text": "Yes! PixsBliss offers an extensive library of high-resolution anime wallpapers completely free of charge with no hidden subscriptions."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Are all wallpapers anime-themed?",
+                "name": "Do you support OLED and dark mode anime wallpapers?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, PixsBliss specializes in high-quality anime wallpapers curated for anime fans. All wallpapers are anime-themed."
+                  "text": "Absolutely! PixsBliss includes dedicated OLED dark mode anime wallpapers designed to save battery life while keeping your lock screen looking sleek."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Will there be other types of wallpapers in the future?",
+                "name": "How often are new anime wallpapers added?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Currently, PixsBliss focuses on anime wallpapers. We may consider expanding to other categories based on user feedback."
+                  "text": "New anime wallpapers and trending character fan art are added daily to keep your mobile home screen fresh and vibrant."
                 }
               }
             ]

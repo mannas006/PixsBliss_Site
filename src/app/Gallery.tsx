@@ -9,11 +9,11 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 const screenshots = [
-  { src: "/SS1.png", },
-  { src: "/SS2.png", },
-  { src: "/SS3.png", },
-  { src: "/SS4.png", },
-  { src: "/SS5.png", },
+  { src: "/SS1.png", alt: "PixsBliss 4K HD Anime Wallpaper App Home Screen" },
+  { src: "/SS2.png", alt: "Explore Trending Mobile Anime Wallpapers & Categories" },
+  { src: "/SS3.png", alt: "Full High-Resolution Anime Wallpaper Preview & Lockscreen Mode" },
+  { src: "/SS4.png", alt: "Fast One-Tap HD Anime Wallpaper Downloads for Mobile" },
+  { src: "/SS5.png", alt: "Aesthetic OLED Dark Mode Anime Wallpapers Collection" },
 ];
 
 export default function Gallery() {
@@ -23,7 +23,7 @@ export default function Gallery() {
     <section className="py-20 bg-gradient-to-br from-[#F9FAFB] to-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-8 text-center">
-          See PixsBliss in Action
+          Experience the #1 Anime Wallpaper App in Action
         </h2>
         <Swiper
           modules={[Navigation, Pagination, EffectFade]}
@@ -48,7 +48,7 @@ export default function Gallery() {
               >
                 <Image
                   src={shot.src}
-                  alt="App screenshot"
+                  alt={shot.alt}
                   fill
                   className="object-cover w-full h-full transition-transform duration-300"
                   sizes="(max-width: 768px) 90vw, (max-width: 1200px) 40vw, 25vw"
@@ -64,7 +64,7 @@ export default function Gallery() {
             <div className="relative max-w-md w-full aspect-[9/19] bg-black rounded-3xl overflow-hidden shadow-2xl">
               <Image
                 src={screenshots[lightbox].src}
-                alt="App screenshot"
+                alt={screenshots[lightbox].alt}
                 fill
                 className="object-contain w-full h-full"
               />
