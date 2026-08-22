@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://pixs-bliss-site.vercel.app';
+  const baseUrl = 'https://pixsbliss.vercel.app';
   const lastModified = new Date();
 
   return [

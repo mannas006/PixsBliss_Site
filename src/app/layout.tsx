@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pixs-bliss-site.vercel.app"),
+  metadataBase: new URL("https://pixsbliss.vercel.app"),
   title: "PixsBliss - 4K & HD Anime Wallpapers | Free Mobile Backgrounds",
   description: "Download 10,000+ free high-quality 4K & HD anime wallpapers for mobile. Explore aesthetic anime backgrounds, dark mode OLED wallpapers, and trending character fan art on PixsBliss.",
   keywords: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "PixsBliss Team" }],
   alternates: {
-    canonical: "https://pixs-bliss-site.vercel.app/",
+    canonical: "https://pixsbliss.vercel.app/",
   },
   robots: {
     index: true,
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: "PixsBliss - 4K & HD Anime Wallpapers | Free Mobile Backgrounds",
     description: "Download 10,000+ free high-quality 4K & HD anime wallpapers for mobile. Transform your phone screen with aesthetic anime backgrounds and live art.",
     type: "website",
-    url: "https://pixs-bliss-site.vercel.app/",
+    url: "https://pixsbliss.vercel.app/",
     siteName: "PixsBliss",
     locale: "en_US",
     images: [
@@ -106,7 +106,7 @@ export default function RootLayout({
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "PixsBliss",
-            "url": "https://pixs-bliss-site.vercel.app/",
+            "url": "https://pixsbliss.vercel.app/",
             "description": "Explore and download high-quality 4K and HD anime wallpapers curated for mobile devices.",
             "publisher": {
               "@type": "Organization",

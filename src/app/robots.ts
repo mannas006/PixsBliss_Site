@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://pixs-bliss-site.vercel.app/sitemap.xml',
+    sitemap: 'https://pixsbliss.vercel.app/sitemap.xml',
   };
 }
